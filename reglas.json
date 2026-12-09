@@ -1,0 +1,1617 @@
+{
+  "version": 1,
+  "updated": "2026-12-09",
+  "moveTo": null,
+  "STYLES": {
+    "old-money": {
+      "f": [
+        3,
+        4.4
+      ],
+      "blazer": 0.5,
+      "colors": [
+        "beige",
+        "navy",
+        "brown",
+        "white",
+        "grey",
+        "green",
+        "ochre",
+        "blue"
+      ],
+      "sig": [
+        "knit",
+        "cardigan",
+        "oxford",
+        "shirt",
+        "knitpolo",
+        "polo",
+        "linenshirt",
+        "chino",
+        "trousers",
+        "loafer",
+        "boatshoe",
+        "blazer",
+        "sportcoat",
+        "overcoat",
+        "trench",
+        "quilted",
+        "waxed",
+        "suede",
+        "balletflat",
+        "skirt"
+      ],
+      "avoid": [
+        "hoodie",
+        "sweat",
+        "track",
+        "sportshorts",
+        "cargo",
+        "workpant",
+        "puffer",
+        "technical",
+        "chunkysneaker",
+        "trailshoe",
+        "retrosneaker",
+        "jersey",
+        "techtop",
+        "biker",
+        "fleece",
+        "overshirt"
+      ],
+      "fabrics": [
+        "cashmere",
+        "wool",
+        "linen",
+        "cotton",
+        "suede",
+        "tweed",
+        "knit"
+      ],
+      "tonal": true,
+      "belt": true,
+      "allow": [
+        "jacketOverTailored"
+      ]
+    },
+    "clasico": {
+      "f": [
+        3,
+        4.6
+      ],
+      "blazer": 0.6,
+      "colors": [
+        "navy",
+        "grey",
+        "beige",
+        "brown",
+        "white",
+        "black",
+        "blue"
+      ],
+      "sig": [
+        "dressshirt",
+        "oxford",
+        "shirt",
+        "knit",
+        "turtleneck",
+        "suitjacket",
+        "blazer",
+        "trousers",
+        "suittrousers",
+        "dressshoe",
+        "loafer",
+        "overcoat",
+        "trench",
+        "chelsea",
+        "heel",
+        "skirt",
+        "blouse"
+      ],
+      "avoid": [
+        "hoodie",
+        "sweat",
+        "track",
+        "sportshorts",
+        "cargo",
+        "workpant",
+        "chunkysneaker",
+        "trailshoe",
+        "retrosneaker",
+        "puffer",
+        "technical",
+        "jersey",
+        "biker",
+        "trucker",
+        "fleece",
+        "rugby",
+        "overshirt",
+        "boatshoe"
+      ],
+      "fabrics": [
+        "wool",
+        "cotton",
+        "cashmere"
+      ],
+      "belt": true
+    },
+    "smart-casual": {
+      "f": [
+        2.4,
+        3.6
+      ],
+      "blazer": 0.5,
+      "colors": [
+        "navy",
+        "beige",
+        "white",
+        "green",
+        "brown",
+        "denim",
+        "grey",
+        "blue",
+        "black"
+      ],
+      "sig": [
+        "blazer",
+        "sportcoat",
+        "knit",
+        "knitpolo",
+        "polo",
+        "oxford",
+        "shirt",
+        "jeans",
+        "chino",
+        "trousers",
+        "loafer",
+        "sneaker",
+        "chelsea",
+        "chukka",
+        "overcoat",
+        "trench",
+        "suede",
+        "turtleneck",
+        "blouse"
+      ],
+      "avoid": [
+        "hoodie",
+        "track",
+        "sportshorts",
+        "cargo",
+        "workpant",
+        "jersey",
+        "techtop",
+        "trailshoe",
+        "chunkysneaker",
+        "fleece"
+      ],
+      "belt": true,
+      "allow": [
+        "teeUnderTailored",
+        "sneakerWithTailoring"
+      ]
+    },
+    "sastreria-italiana": {
+      "f": [
+        3,
+        4.5
+      ],
+      "blazer": 0.85,
+      "colors": [
+        "navy",
+        "beige",
+        "brown",
+        "blue",
+        "white",
+        "grey",
+        "green",
+        "ochre"
+      ],
+      "sig": [
+        "blazer",
+        "sportcoat",
+        "suitjacket",
+        "shirt",
+        "linenshirt",
+        "knit",
+        "knitpolo",
+        "turtleneck",
+        "trousers",
+        "suittrousers",
+        "loafer",
+        "dressshoe",
+        "overcoat",
+        "suede",
+        "trench"
+      ],
+      "avoid": [
+        "hoodie",
+        "sweat",
+        "track",
+        "sportshorts",
+        "cargo",
+        "workpant",
+        "chunkysneaker",
+        "trailshoe",
+        "puffer",
+        "technical",
+        "jersey",
+        "biker",
+        "trucker",
+        "fleece",
+        "jeans"
+      ],
+      "fabrics": [
+        "linen",
+        "wool",
+        "cashmere",
+        "suede"
+      ],
+      "belt": true
+    },
+    "parisino": {
+      "f": [
+        2.5,
+        4
+      ],
+      "blazer": 0.45,
+      "colors": [
+        "black",
+        "white",
+        "navy",
+        "beige",
+        "denim",
+        "grey",
+        "red"
+      ],
+      "sig": [
+        "trench",
+        "blazer",
+        "shirt",
+        "blouse",
+        "tee",
+        "knit",
+        "cardigan",
+        "turtleneck",
+        "jeans",
+        "trousers",
+        "skirt",
+        "balletflat",
+        "loafer",
+        "heel",
+        "boot",
+        "sneaker",
+        "overcoat"
+      ],
+      "avoid": [
+        "hoodie",
+        "track",
+        "sportshorts",
+        "cargo",
+        "workpant",
+        "puffer",
+        "technical",
+        "chunkysneaker",
+        "trailshoe",
+        "jersey",
+        "fleece"
+      ],
+      "allow": [
+        "teeUnderTailored",
+        "sneakerWithTailoring"
+      ]
+    },
+    "noche": {
+      "f": [
+        3,
+        4.6
+      ],
+      "blazer": 0.5,
+      "colors": [
+        "black",
+        "navy",
+        "grey",
+        "white",
+        "red"
+      ],
+      "sig": [
+        "blazer",
+        "suitjacket",
+        "shirt",
+        "blouse",
+        "knit",
+        "turtleneck",
+        "top",
+        "trousers",
+        "suittrousers",
+        "skirt",
+        "leatherpant",
+        "heel",
+        "dressshoe",
+        "loafer",
+        "chelsea",
+        "overcoat",
+        "biker",
+        "leatherjacket"
+      ],
+      "avoid": [
+        "hoodie",
+        "sweat",
+        "track",
+        "sportshorts",
+        "cargo",
+        "workpant",
+        "puffer",
+        "technical",
+        "trailshoe",
+        "chunkysneaker",
+        "boatshoe",
+        "jersey",
+        "flannel",
+        "fleece",
+        "quilted",
+        "waxed"
+      ],
+      "fabrics": [
+        "satin",
+        "velvet",
+        "leather",
+        "wool"
+      ],
+      "tonal": true,
+      "allow": [
+        "jacketOverTailored"
+      ]
+    },
+    "minimalista": {
+      "f": [
+        2,
+        4
+      ],
+      "blazer": 0.3,
+      "colors": [
+        "black",
+        "white",
+        "grey",
+        "beige",
+        "navy",
+        "brown",
+        "green"
+      ],
+      "sig": [
+        "knit",
+        "tee",
+        "turtleneck",
+        "shirt",
+        "trousers",
+        "jeans",
+        "sneaker",
+        "loafer",
+        "chelsea",
+        "overcoat",
+        "trench",
+        "blazer",
+        "top"
+      ],
+      "avoid": [
+        "rugby",
+        "jersey",
+        "cargo",
+        "track",
+        "flannel",
+        "cowboy",
+        "fleece",
+        "quilted"
+      ],
+      "plain": true,
+      "tonal": true,
+      "maxColors": 3,
+      "allow": [
+        "teeUnderTailored",
+        "sneakerWithTailoring",
+        "highLow"
+      ]
+    },
+    "escandinavo": {
+      "f": [
+        2,
+        3.6
+      ],
+      "blazer": 0.25,
+      "colors": [
+        "grey",
+        "white",
+        "beige",
+        "black",
+        "brown",
+        "navy",
+        "green"
+      ],
+      "sig": [
+        "knit",
+        "cardigan",
+        "tee",
+        "shirt",
+        "trousers",
+        "jeans",
+        "sneaker",
+        "chunkysneaker",
+        "loafer",
+        "boot",
+        "overcoat",
+        "quilted",
+        "blazer",
+        "turtleneck"
+      ],
+      "avoid": [
+        "jersey",
+        "cowboy",
+        "rugby",
+        "track"
+      ],
+      "tonal": true,
+      "volume": true,
+      "maxColors": 3,
+      "allow": [
+        "teeUnderTailored",
+        "sneakerWithTailoring",
+        "highLow"
+      ]
+    },
+    "japones": {
+      "f": [
+        2,
+        3.4
+      ],
+      "blazer": 0.1,
+      "colors": [
+        "black",
+        "grey",
+        "beige",
+        "brown",
+        "green",
+        "navy",
+        "white",
+        "denim"
+      ],
+      "sig": [
+        "workpant",
+        "cargo",
+        "trousers",
+        "jeans",
+        "tee",
+        "shirt",
+        "overshirt",
+        "chore",
+        "knit",
+        "cardigan",
+        "boot",
+        "sneaker",
+        "clog",
+        "fieldjacket"
+      ],
+      "avoid": [
+        "jersey",
+        "suitjacket",
+        "dressshoe",
+        "heel",
+        "rugby"
+      ],
+      "tonal": true,
+      "volume": true,
+      "maxColors": 3
+    },
+    "urbano": {
+      "f": [
+        1,
+        2.6
+      ],
+      "blazer": 0.05,
+      "colors": [
+        "black",
+        "grey",
+        "white",
+        "denim",
+        "brown",
+        "beige",
+        "green"
+      ],
+      "sig": [
+        "hoodie",
+        "sweat",
+        "tee",
+        "jeans",
+        "cargo",
+        "track",
+        "sneaker",
+        "chunkysneaker",
+        "retrosneaker",
+        "bomber",
+        "puffer",
+        "trucker",
+        "workpant"
+      ],
+      "avoid": [
+        "suitjacket",
+        "dressshoe",
+        "boatshoe",
+        "heel",
+        "trench",
+        "peacoat",
+        "suittrousers"
+      ],
+      "volume": true,
+      "sport": true,
+      "allow": [
+        "hoodieUnderTailored",
+        "teeUnderTailored",
+        "sneakerWithTailoring",
+        "highLow"
+      ]
+    },
+    "futbolero": {
+      "f": [
+        1,
+        2.2
+      ],
+      "blazer": 0,
+      "colors": [
+        "white",
+        "navy",
+        "red",
+        "green",
+        "blue",
+        "black",
+        "denim",
+        "grey"
+      ],
+      "sig": [
+        "jersey",
+        "tee",
+        "track",
+        "jeans",
+        "retrosneaker",
+        "sneaker",
+        "bomber",
+        "technical",
+        "rugby"
+      ],
+      "avoid": [
+        "blazer",
+        "suitjacket",
+        "sportcoat",
+        "dressshoe",
+        "loafer",
+        "heel",
+        "overcoat",
+        "trench",
+        "suittrousers"
+      ],
+      "volume": true,
+      "sport": true
+    },
+    "country-ingles": {
+      "f": [
+        2.4,
+        3.6
+      ],
+      "blazer": 0.45,
+      "colors": [
+        "brown",
+        "green",
+        "beige",
+        "ochre",
+        "navy",
+        "white",
+        "red"
+      ],
+      "sig": [
+        "flannel",
+        "shirt",
+        "oxford",
+        "knit",
+        "turtleneck",
+        "vest",
+        "cardigan",
+        "sportcoat",
+        "waxed",
+        "quilted",
+        "gilet",
+        "chino",
+        "trousers",
+        "jeans",
+        "boot",
+        "chelsea",
+        "chukka",
+        "dressshoe",
+        "loafer",
+        "highboot",
+        "skirt"
+      ],
+      "avoid": [
+        "hoodie",
+        "track",
+        "sportshorts",
+        "cargo",
+        "technical",
+        "chunkysneaker",
+        "trailshoe",
+        "sneaker",
+        "retrosneaker",
+        "jersey",
+        "suitjacket",
+        "heel",
+        "sandal",
+        "leatherblazer",
+        "biker",
+        "leatherjacket"
+      ],
+      "fabrics": [
+        "tweed",
+        "corduroy",
+        "wool",
+        "waxed",
+        "suede",
+        "flannel"
+      ],
+      "belt": true,
+      "allow": [
+        "jacketOverTailored"
+      ]
+    },
+    "preppy": {
+      "f": [
+        2,
+        3.6
+      ],
+      "blazer": 0.4,
+      "colors": [
+        "navy",
+        "white",
+        "beige",
+        "green",
+        "red",
+        "blue",
+        "ochre"
+      ],
+      "sig": [
+        "oxford",
+        "shirt",
+        "rugby",
+        "polo",
+        "knit",
+        "cardigan",
+        "chino",
+        "jeans",
+        "shorts",
+        "loafer",
+        "boatshoe",
+        "sneaker",
+        "blazer",
+        "sportcoat",
+        "quilted",
+        "trench",
+        "bomber",
+        "skirt",
+        "balletflat"
+      ],
+      "avoid": [
+        "hoodie",
+        "track",
+        "sportshorts",
+        "cargo",
+        "workpant",
+        "chunkysneaker",
+        "trailshoe",
+        "jersey",
+        "biker",
+        "technical"
+      ],
+      "belt": true,
+      "allow": [
+        "jacketOverTailored"
+      ]
+    },
+    "workwear": {
+      "f": [
+        1.5,
+        2.6
+      ],
+      "blazer": 0,
+      "colors": [
+        "brown",
+        "ochre",
+        "beige",
+        "green",
+        "navy",
+        "black",
+        "denim",
+        "grey",
+        "white"
+      ],
+      "sig": [
+        "chore",
+        "overshirt",
+        "trucker",
+        "fieldjacket",
+        "denimshirt",
+        "flannel",
+        "tee",
+        "sweat",
+        "hoodie",
+        "workpant",
+        "cargo",
+        "jeans",
+        "workboot",
+        "boot",
+        "sneaker",
+        "chukka",
+        "quilted"
+      ],
+      "avoid": [
+        "blazer",
+        "suitjacket",
+        "sportcoat",
+        "loafer",
+        "dressshoe",
+        "heel",
+        "track",
+        "overcoat",
+        "trench",
+        "suittrousers",
+        "balletflat"
+      ],
+      "fabrics": [
+        "canvas",
+        "denim",
+        "corduroy",
+        "flannel"
+      ],
+      "volume": true,
+      "allow": [
+        "doubleDenim"
+      ]
+    },
+    "outdoor": {
+      "f": [
+        1,
+        2.6
+      ],
+      "blazer": 0,
+      "colors": [
+        "green",
+        "brown",
+        "beige",
+        "navy",
+        "grey",
+        "black",
+        "ochre",
+        "red"
+      ],
+      "sig": [
+        "fleece",
+        "technical",
+        "puffer",
+        "parka",
+        "gilet",
+        "quilted",
+        "tee",
+        "sweat",
+        "cargo",
+        "trailshoe",
+        "boot",
+        "chunkysneaker",
+        "shorts"
+      ],
+      "avoid": [
+        "blazer",
+        "suitjacket",
+        "sportcoat",
+        "dressshoe",
+        "loafer",
+        "heel",
+        "overcoat",
+        "trench",
+        "suittrousers",
+        "balletflat"
+      ],
+      "sport": true,
+      "volume": true
+    },
+    "vintage": {
+      "f": [
+        2,
+        3.2
+      ],
+      "blazer": 0.3,
+      "colors": [
+        "brown",
+        "ochre",
+        "denim",
+        "beige",
+        "red",
+        "green",
+        "navy"
+      ],
+      "sig": [
+        "leatherjacket",
+        "suede",
+        "trucker",
+        "rugby",
+        "knit",
+        "cardigan",
+        "shirt",
+        "jeans",
+        "trousers",
+        "boot",
+        "loafer",
+        "retrosneaker",
+        "chelsea",
+        "cowboy",
+        "skirt"
+      ],
+      "avoid": [
+        "technical",
+        "puffer",
+        "track",
+        "chunkysneaker",
+        "trailshoe",
+        "fleece"
+      ],
+      "allow": [
+        "doubleDenim"
+      ]
+    },
+    "bohemio": {
+      "f": [
+        2,
+        3.2
+      ],
+      "blazer": 0.1,
+      "colors": [
+        "beige",
+        "brown",
+        "ochre",
+        "white",
+        "green",
+        "red"
+      ],
+      "sig": [
+        "blouse",
+        "linenshirt",
+        "shirt",
+        "knit",
+        "cardigan",
+        "skirt",
+        "trousers",
+        "jeans",
+        "suede",
+        "boot",
+        "cowboy",
+        "sandal",
+        "espadrille",
+        "highboot"
+      ],
+      "avoid": [
+        "suitjacket",
+        "dressshoe",
+        "technical",
+        "track",
+        "jersey",
+        "puffer"
+      ],
+      "fabrics": [
+        "linen",
+        "suede",
+        "cotton"
+      ],
+      "volume": true
+    },
+    "rock": {
+      "f": [
+        1.5,
+        3.2
+      ],
+      "blazer": 0.15,
+      "colors": [
+        "black",
+        "grey",
+        "denim",
+        "white",
+        "red"
+      ],
+      "sig": [
+        "biker",
+        "leatherjacket",
+        "tee",
+        "shirt",
+        "jeans",
+        "leatherpant",
+        "boot",
+        "chelsea",
+        "cowboy",
+        "highboot",
+        "leatherblazer"
+      ],
+      "avoid": [
+        "boatshoe",
+        "chino",
+        "polo",
+        "rugby",
+        "quilted",
+        "technical",
+        "puffer",
+        "balletflat",
+        "espadrille",
+        "waxed"
+      ],
+      "allow": [
+        "jacketOverTailored",
+        "teeUnderTailored",
+        "doubleDenim"
+      ]
+    },
+    "dark-academia": {
+      "f": [
+        2.8,
+        4
+      ],
+      "blazer": 0.5,
+      "colors": [
+        "brown",
+        "black",
+        "grey",
+        "green",
+        "navy",
+        "beige",
+        "red"
+      ],
+      "sig": [
+        "sportcoat",
+        "blazer",
+        "knit",
+        "turtleneck",
+        "cardigan",
+        "vest",
+        "oxford",
+        "shirt",
+        "trousers",
+        "skirt",
+        "overcoat",
+        "trench",
+        "dressshoe",
+        "loafer",
+        "chelsea",
+        "boot"
+      ],
+      "avoid": [
+        "hoodie",
+        "track",
+        "sportshorts",
+        "cargo",
+        "puffer",
+        "technical",
+        "sneaker",
+        "chunkysneaker",
+        "trailshoe",
+        "jersey",
+        "sandal",
+        "fleece"
+      ],
+      "fabrics": [
+        "tweed",
+        "corduroy",
+        "wool"
+      ],
+      "belt": true
+    },
+    "mediterraneo": {
+      "f": [
+        2,
+        3.6
+      ],
+      "blazer": 0.2,
+      "colors": [
+        "white",
+        "beige",
+        "blue",
+        "navy",
+        "denim",
+        "ochre",
+        "green"
+      ],
+      "sig": [
+        "linenshirt",
+        "shirt",
+        "polo",
+        "knitpolo",
+        "tee",
+        "trousers",
+        "chino",
+        "shorts",
+        "espadrille",
+        "loafer",
+        "boatshoe",
+        "sandal",
+        "blazer",
+        "skirt",
+        "blouse"
+      ],
+      "avoid": [
+        "puffer",
+        "technical",
+        "parka",
+        "overcoat",
+        "hoodie",
+        "track",
+        "boot",
+        "highboot",
+        "workboot",
+        "fleece",
+        "shearling"
+      ],
+      "fabrics": [
+        "linen",
+        "cotton"
+      ]
+    },
+    "deportivo": {
+      "f": [
+        1,
+        1.8
+      ],
+      "blazer": 0,
+      "colors": [
+        "black",
+        "grey",
+        "white",
+        "navy",
+        "blue",
+        "red",
+        "green"
+      ],
+      "sig": [
+        "track",
+        "sportshorts",
+        "tee",
+        "techtop",
+        "sweat",
+        "hoodie",
+        "sneaker",
+        "chunkysneaker",
+        "trailshoe",
+        "technical",
+        "fleece",
+        "puffer"
+      ],
+      "avoid": [
+        "blazer",
+        "suitjacket",
+        "sportcoat",
+        "dressshoe",
+        "loafer",
+        "heel",
+        "overcoat",
+        "trench",
+        "shirt",
+        "dressshirt"
+      ],
+      "sport": true,
+      "volume": true
+    }
+  },
+  "COLOR_PAIRS": [
+    [
+      "navy",
+      "beige",
+      0.35
+    ],
+    [
+      "navy",
+      "brown",
+      0.35
+    ],
+    [
+      "navy",
+      "grey",
+      0.3
+    ],
+    [
+      "navy",
+      "white",
+      0.3
+    ],
+    [
+      "navy",
+      "ochre",
+      0.3
+    ],
+    [
+      "green",
+      "beige",
+      0.35
+    ],
+    [
+      "green",
+      "brown",
+      0.3
+    ],
+    [
+      "green",
+      "white",
+      0.2
+    ],
+    [
+      "green",
+      "navy",
+      0.2
+    ],
+    [
+      "black",
+      "white",
+      0.3
+    ],
+    [
+      "black",
+      "grey",
+      0.25
+    ],
+    [
+      "grey",
+      "white",
+      0.25
+    ],
+    [
+      "brown",
+      "beige",
+      0.3
+    ],
+    [
+      "brown",
+      "white",
+      0.2
+    ],
+    [
+      "denim",
+      "white",
+      0.3
+    ],
+    [
+      "denim",
+      "beige",
+      0.25
+    ],
+    [
+      "denim",
+      "grey",
+      0.2
+    ],
+    [
+      "denim",
+      "brown",
+      0.25
+    ],
+    [
+      "denim",
+      "navy",
+      0.1
+    ],
+    [
+      "ochre",
+      "white",
+      0.2
+    ],
+    [
+      "ochre",
+      "beige",
+      0.2
+    ],
+    [
+      "blue",
+      "beige",
+      0.25
+    ],
+    [
+      "blue",
+      "grey",
+      0.2
+    ],
+    [
+      "blue",
+      "white",
+      0.25
+    ],
+    [
+      "red",
+      "navy",
+      0.15
+    ],
+    [
+      "red",
+      "denim",
+      0.15
+    ],
+    [
+      "red",
+      "grey",
+      0.1
+    ],
+    [
+      "red",
+      "black",
+      0.1
+    ],
+    [
+      "navy",
+      "black",
+      -0.3
+    ],
+    [
+      "red",
+      "green",
+      -0.7
+    ],
+    [
+      "red",
+      "ochre",
+      -0.4
+    ],
+    [
+      "blue",
+      "green",
+      -0.25
+    ],
+    [
+      "ochre",
+      "grey",
+      -0.15
+    ],
+    [
+      "blue",
+      "denim",
+      -0.15
+    ],
+    [
+      "red",
+      "brown",
+      -0.15
+    ],
+    [
+      "black",
+      "brown",
+      -0.15
+    ]
+  ],
+  "NEUTRALS": [
+    "black",
+    "white",
+    "grey",
+    "navy",
+    "beige",
+    "brown",
+    "denim"
+  ],
+  "SHOE_BOTTOM": {
+    "dressshoe": {
+      "suittrousers": 2,
+      "trousers": 1.5,
+      "chino": 0.5,
+      "jeans": -0.6,
+      "cargo": -2,
+      "workpant": -2,
+      "track": -2,
+      "shorts": -2,
+      "sportshorts": -2,
+      "skirt": 0.5,
+      "leatherpant": 0.3
+    },
+    "loafer": {
+      "suittrousers": 1,
+      "trousers": 1.5,
+      "chino": 1.5,
+      "jeans": 1,
+      "shorts": 1,
+      "cargo": -1,
+      "workpant": -1,
+      "track": -2,
+      "sportshorts": -2,
+      "skirt": 1,
+      "leatherpant": 0.5
+    },
+    "boatshoe": {
+      "chino": 1.5,
+      "shorts": 1.5,
+      "jeans": 0.8,
+      "trousers": 0.3,
+      "suittrousers": -1.5,
+      "track": -2,
+      "cargo": -0.5,
+      "skirt": 0
+    },
+    "chelsea": {
+      "jeans": 1.5,
+      "trousers": 1,
+      "suittrousers": 0.6,
+      "chino": 0.8,
+      "leatherpant": 1.2,
+      "shorts": -1.5,
+      "track": -1.5,
+      "sportshorts": -2,
+      "skirt": 0.5
+    },
+    "chukka": {
+      "jeans": 1.5,
+      "chino": 1.5,
+      "trousers": 0.6,
+      "workpant": 1,
+      "cargo": 0.5,
+      "suittrousers": -0.5,
+      "shorts": -1,
+      "track": -1.5
+    },
+    "workboot": {
+      "jeans": 1.5,
+      "workpant": 2,
+      "cargo": 1.5,
+      "chino": 0.3,
+      "trousers": -0.5,
+      "suittrousers": -2,
+      "shorts": -1,
+      "track": -1,
+      "skirt": -1
+    },
+    "boot": {
+      "jeans": 1.5,
+      "trousers": 0.8,
+      "chino": 0.6,
+      "leatherpant": 1.2,
+      "workpant": 1,
+      "cargo": 0.8,
+      "skirt": 1,
+      "suittrousers": 0,
+      "shorts": -1,
+      "track": -1.5
+    },
+    "cowboy": {
+      "jeans": 1.8,
+      "skirt": 1,
+      "leatherpant": 1,
+      "trousers": 0,
+      "suittrousers": -1.5,
+      "track": -2,
+      "shorts": -0.5
+    },
+    "highboot": {
+      "skirt": 2,
+      "jeans": 0.8,
+      "leatherpant": 1,
+      "trousers": 0.2,
+      "shorts": 0.5,
+      "track": -2,
+      "cargo": -1,
+      "suittrousers": -1
+    },
+    "heel": {
+      "trousers": 1.5,
+      "suittrousers": 1.5,
+      "skirt": 1.8,
+      "jeans": 1,
+      "leatherpant": 1.2,
+      "cargo": -0.5,
+      "track": -2,
+      "workpant": -1.5,
+      "shorts": 0
+    },
+    "mule": {
+      "trousers": 1.5,
+      "jeans": 1,
+      "skirt": 1.5,
+      "suittrousers": 1,
+      "shorts": 0.5,
+      "track": -1.5,
+      "cargo": -0.5
+    },
+    "balletflat": {
+      "jeans": 1.5,
+      "trousers": 1.5,
+      "skirt": 1.8,
+      "chino": 1,
+      "suittrousers": 0.8,
+      "shorts": 0.5,
+      "track": -1.5,
+      "cargo": -0.5,
+      "workpant": -1
+    },
+    "sneaker": {
+      "jeans": 1.5,
+      "chino": 1,
+      "trousers": 0.5,
+      "cargo": 1,
+      "workpant": 1,
+      "shorts": 1.2,
+      "track": 1,
+      "sportshorts": 1,
+      "suittrousers": -1,
+      "skirt": 0.3,
+      "leatherpant": 0.5
+    },
+    "retrosneaker": {
+      "jeans": 1.8,
+      "track": 1.5,
+      "cargo": 1,
+      "shorts": 1.2,
+      "sportshorts": 1.2,
+      "chino": 0.6,
+      "trousers": 0,
+      "suittrousers": -1.5,
+      "skirt": 0.5
+    },
+    "chunkysneaker": {
+      "track": 1.5,
+      "cargo": 1.5,
+      "jeans": 1,
+      "sportshorts": 1.2,
+      "shorts": 0.5,
+      "chino": -0.5,
+      "trousers": -0.8,
+      "suittrousers": -2,
+      "skirt": -1
+    },
+    "trailshoe": {
+      "track": 1.2,
+      "cargo": 1.5,
+      "sportshorts": 1.2,
+      "shorts": 0.8,
+      "jeans": 0.3,
+      "chino": -1,
+      "trousers": -1.5,
+      "suittrousers": -2,
+      "skirt": -2
+    },
+    "sandal": {
+      "shorts": 1.5,
+      "chino": 0.6,
+      "trousers": 0.6,
+      "jeans": 0.2,
+      "skirt": 1,
+      "suittrousers": -2,
+      "track": -0.5,
+      "workpant": -1.5
+    },
+    "espadrille": {
+      "chino": 1.5,
+      "shorts": 1.5,
+      "trousers": 1,
+      "jeans": 0.8,
+      "skirt": 1,
+      "suittrousers": -1,
+      "track": -1.5,
+      "workpant": -1
+    },
+    "clog": {
+      "workpant": 1,
+      "jeans": 1,
+      "trousers": 0.8,
+      "cargo": 0.5,
+      "suittrousers": -1.5,
+      "track": -1
+    }
+  },
+  "TOP_BOTTOM": {
+    "hoodie": {
+      "track": 1.2,
+      "jeans": 1,
+      "cargo": 1,
+      "workpant": 1,
+      "chino": -0.3,
+      "trousers": -0.8,
+      "suittrousers": -2,
+      "skirt": -0.6
+    },
+    "sweat": {
+      "jeans": 1,
+      "track": 1,
+      "cargo": 0.8,
+      "chino": 0.5,
+      "trousers": 0,
+      "suittrousers": -1.5
+    },
+    "jersey": {
+      "jeans": 1.5,
+      "track": 1,
+      "shorts": 1,
+      "cargo": 0.8,
+      "trousers": -1,
+      "suittrousers": -2,
+      "skirt": 0.3
+    },
+    "techtop": {
+      "track": 1.5,
+      "sportshorts": 1.5,
+      "shorts": 0.5,
+      "jeans": -0.5,
+      "trousers": -1.5,
+      "suittrousers": -2
+    },
+    "dressshirt": {
+      "suittrousers": 1.5,
+      "trousers": 1.5,
+      "chino": 0.6,
+      "jeans": 0,
+      "track": -2,
+      "cargo": -1,
+      "sportshorts": -2
+    },
+    "oxford": {
+      "chino": 1.5,
+      "jeans": 1.2,
+      "trousers": 1,
+      "suittrousers": 0.5,
+      "shorts": 0.6,
+      "track": -1.5
+    },
+    "flannel": {
+      "jeans": 1.5,
+      "workpant": 1.2,
+      "chino": 0.8,
+      "cargo": 0.8,
+      "trousers": 0,
+      "suittrousers": -1.5
+    },
+    "denimshirt": {
+      "chino": 1.2,
+      "trousers": 0.6,
+      "workpant": 0.8,
+      "jeans": -0.4,
+      "suittrousers": -1
+    },
+    "linenshirt": {
+      "trousers": 1.2,
+      "chino": 1.2,
+      "shorts": 1.5,
+      "jeans": 0.8,
+      "suittrousers": 0.3,
+      "track": -1
+    },
+    "knitpolo": {
+      "trousers": 1.5,
+      "chino": 1.5,
+      "jeans": 1,
+      "suittrousers": 0.8,
+      "shorts": 0.8,
+      "track": -1.5
+    },
+    "rugby": {
+      "chino": 1.5,
+      "jeans": 1.5,
+      "cargo": 0.6,
+      "trousers": 0,
+      "suittrousers": -1.5
+    },
+    "turtleneck": {
+      "trousers": 1.5,
+      "suittrousers": 1,
+      "jeans": 1,
+      "chino": 0.8,
+      "skirt": 1.2,
+      "track": -1.5,
+      "shorts": -1.5
+    },
+    "blouse": {
+      "trousers": 1.5,
+      "skirt": 1.5,
+      "jeans": 1.2,
+      "suittrousers": 1,
+      "track": -1.5,
+      "cargo": -0.3
+    },
+    "tank": {
+      "shorts": 1,
+      "jeans": 1,
+      "skirt": 1,
+      "trousers": 0.6,
+      "suittrousers": -0.5,
+      "track": 0.5
+    }
+  }
+}
